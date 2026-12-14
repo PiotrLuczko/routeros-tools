@@ -1,0 +1,6 @@
+credentials.ini
+configs/
+device-files/
+__pycache__/
+*.backup
+*.npk
