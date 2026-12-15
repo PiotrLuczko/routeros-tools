@@ -4,3 +4,4 @@ device-files/
 __pycache__/
 *.backup
 *.npk
+docs/superpowers/
