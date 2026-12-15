@@ -1,7 +1,7 @@
 # routeros-tools
 
 Small command-line tools I use to look after the MikroTik devices on my home network.
-Pure Python 3 standard library: no dependencies to install. Tested with Python 3.12.
+Pure Python 3 standard library: no dependencies to install. Tested with Python 3.10–3.14.
 
 RouterOS v7 is reached through its REST API and v6 through the classic RouterOS API,
 behind one shared interface, so most tools work on a mixed network.
